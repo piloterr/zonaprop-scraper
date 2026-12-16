@@ -15,8 +15,8 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [ZonaProp Property API](#zonaprop-property-api) | `/v2/zonaprop/property` | 2 | Read one ZonaProp listing from its URL. You get the asking price in USD or ARS, the address, and the publisher. |
-| [ZonaProp Search API](#zonaprop-search-api) | `/v2/zonaprop/search` | 2 | Search ZonaProp for apartments or houses in an Argentine city. Page with pagina. A few featured ads can repeat. Development projects priced 'from' are left out. |
+| [ZonaProp Property API](#zonaprop-property-api) | `/v2/zonaprop/property` | 200 | Read one ZonaProp listing from its URL. You get the asking price in USD or ARS, the address, and the publisher. |
+| [ZonaProp Search API](#zonaprop-search-api) | `/v2/zonaprop/search` | 200 | Search ZonaProp for apartments or houses in an Argentine city. Page with pagina. A few featured ads can repeat. Development projects priced 'from' are left out. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one ZonaProp listing from its URL. You get the asking price in USD or ARS, the address, and the publisher.
 
-`GET | POST https://api.piloterr.com/v2/zonaprop/property` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/zonaprop/property` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -210,7 +210,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search ZonaProp for apartments or houses in an Argentine city. Page with pagina. A few featured ads can repeat. Development projects priced 'from' are left out.
 
-`GET | POST https://api.piloterr.com/v2/zonaprop/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/zonaprop/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -405,7 +405,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/zonaprop/property` **2**, `/v2/zonaprop/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/zonaprop/property` **200**, `/v2/zonaprop/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the ZonaProp API return?
 
